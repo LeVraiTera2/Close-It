@@ -1,0 +1,16 @@
+name: iOS Build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: |
+          xcodebuild -scheme J1 -project J1/J1.xcodeproj -destination 'platform=iOS Simulator,name=iPhone 15' build

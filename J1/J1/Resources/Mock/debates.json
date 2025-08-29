@@ -1,0 +1,302 @@
+[
+  {
+    "id": "debate1",
+    "question": "Pain au chocolat vs Chocolatine?",
+    "optionA": "Pain au chocolat",
+    "optionB": "Chocolatine",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-08-29",
+    "slug": "pain-au-chocolat-vs-chocolatine"
+  },
+  {
+    "id": "debate2",
+    "question": "Chat vs Chien?",
+    "optionA": "Chat",
+    "optionB": "Chien",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-08-30",
+    "slug": "chat-vs-chien"
+  },
+  {
+    "id": "debate3",
+    "question": "Thé vs Café?",
+    "optionA": "Thé",
+    "optionB": "Café",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-08-31",
+    "slug": "thé-vs-café"
+  },
+  {
+    "id": "debate4",
+    "question": "Bureau vs Télétravail?",
+    "optionA": "Bureau",
+    "optionB": "Télétravail",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-01",
+    "slug": "bureau-vs-télétravail"
+  },
+  {
+    "id": "debate5",
+    "question": "Vacances à la mer vs Vacances à la montagne?",
+    "optionA": "Vacances à la mer",
+    "optionB": "Vacances à la montagne",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-02",
+    "slug": "vacances-à-la-mer-vs-vacances-à-la-montagne"
+  },
+  {
+    "id": "debate6",
+    "question": "iOS vs Android?",
+    "optionA": "iOS",
+    "optionB": "Android",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-03",
+    "slug": "ios-vs-android"
+  },
+  {
+    "id": "debate7",
+    "question": "Matin vs Soir?",
+    "optionA": "Matin",
+    "optionB": "Soir",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-04",
+    "slug": "matin-vs-soir"
+  },
+  {
+    "id": "debate8",
+    "question": "Netflix vs YouTube?",
+    "optionA": "Netflix",
+    "optionB": "YouTube",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-05",
+    "slug": "netflix-vs-youtube"
+  },
+  {
+    "id": "debate9",
+    "question": "Football vs Basket?",
+    "optionA": "Football",
+    "optionB": "Basket",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-06",
+    "slug": "football-vs-basket"
+  },
+  {
+    "id": "debate10",
+    "question": "Pizza vs Burger?",
+    "optionA": "Pizza",
+    "optionB": "Burger",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-07",
+    "slug": "pizza-vs-burger"
+  },
+  {
+    "id": "debate11",
+    "question": "Train vs Avion?",
+    "optionA": "Train",
+    "optionB": "Avion",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-08",
+    "slug": "train-vs-avion"
+  },
+  {
+    "id": "debate12",
+    "question": "Mac vs PC?",
+    "optionA": "Mac",
+    "optionB": "PC",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-09",
+    "slug": "mac-vs-pc"
+  },
+  {
+    "id": "debate13",
+    "question": "Lecture vs Film?",
+    "optionA": "Lecture",
+    "optionB": "Film",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-10",
+    "slug": "lecture-vs-film"
+  },
+  {
+    "id": "debate14",
+    "question": "Spotify vs Apple Music?",
+    "optionA": "Spotify",
+    "optionB": "Apple Music",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-11",
+    "slug": "spotify-vs-apple-music"
+  },
+  {
+    "id": "debate15",
+    "question": "Instagram vs TikTok?",
+    "optionA": "Instagram",
+    "optionB": "TikTok",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-12",
+    "slug": "instagram-vs-tiktok"
+  },
+  {
+    "id": "debate16",
+    "question": "Voiture vs Vélo?",
+    "optionA": "Voiture",
+    "optionB": "Vélo",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-13",
+    "slug": "voiture-vs-vélo"
+  },
+  {
+    "id": "debate17",
+    "question": "Ville vs Campagne?",
+    "optionA": "Ville",
+    "optionB": "Campagne",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-14",
+    "slug": "ville-vs-campagne"
+  },
+  {
+    "id": "debate18",
+    "question": "Star Wars vs Star Trek?",
+    "optionA": "Star Wars",
+    "optionB": "Star Trek",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-15",
+    "slug": "star-wars-vs-star-trek"
+  },
+  {
+    "id": "debate19",
+    "question": "Sushi vs Tacos?",
+    "optionA": "Sushi",
+    "optionB": "Tacos",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-16",
+    "slug": "sushi-vs-tacos"
+  },
+  {
+    "id": "debate20",
+    "question": "Bière vs Vin?",
+    "optionA": "Bière",
+    "optionB": "Vin",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-17",
+    "slug": "bière-vs-vin"
+  },
+  {
+    "id": "debate21",
+    "question": "Montre analogique vs Smartwatch?",
+    "optionA": "Montre analogique",
+    "optionB": "Smartwatch",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-18",
+    "slug": "montre-analogique-vs-smartwatch"
+  },
+  {
+    "id": "debate22",
+    "question": "Jeu vidéo vs Jeu de société?",
+    "optionA": "Jeu vidéo",
+    "optionB": "Jeu de société",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-19",
+    "slug": "jeu-vidéo-vs-jeu-de-société"
+  },
+  {
+    "id": "debate23",
+    "question": "Travail en équipe vs Travail solo?",
+    "optionA": "Travail en équipe",
+    "optionB": "Travail solo",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-20",
+    "slug": "travail-en-équipe-vs-travail-solo"
+  },
+  {
+    "id": "debate24",
+    "question": "Montagne russe vs Grande roue?",
+    "optionA": "Montagne russe",
+    "optionB": "Grande roue",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-21",
+    "slug": "montagne-russe-vs-grande-roue"
+  },
+  {
+    "id": "debate25",
+    "question": "Livre papier vs Livre numérique?",
+    "optionA": "Livre papier",
+    "optionB": "Livre numérique",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-22",
+    "slug": "livre-papier-vs-livre-numérique"
+  },
+  {
+    "id": "debate26",
+    "question": "Console vs PC gaming?",
+    "optionA": "Console",
+    "optionB": "PC gaming",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-23",
+    "slug": "console-vs-pc-gaming"
+  },
+  {
+    "id": "debate27",
+    "question": "Dormir tôt vs Veiller tard?",
+    "optionA": "Dormir tôt",
+    "optionB": "Veiller tard",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-24",
+    "slug": "dormir-tôt-vs-veiller-tard"
+  },
+  {
+    "id": "debate28",
+    "question": "Cinéma vs Théâtre?",
+    "optionA": "Cinéma",
+    "optionB": "Théâtre",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-25",
+    "slug": "cinéma-vs-théâtre"
+  },
+  {
+    "id": "debate29",
+    "question": "Burger végétal vs Burger boeuf?",
+    "optionA": "Burger végétal",
+    "optionB": "Burger boeuf",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-26",
+    "slug": "burger-végétal-vs-burger-boeuf"
+  },
+  {
+    "id": "debate30",
+    "question": "Pluie vs Neige?",
+    "optionA": "Pluie",
+    "optionB": "Neige",
+    "votesA": 0,
+    "votesB": 0,
+    "date": "2025-09-27",
+    "slug": "pluie-vs-neige"
+  }
+]
